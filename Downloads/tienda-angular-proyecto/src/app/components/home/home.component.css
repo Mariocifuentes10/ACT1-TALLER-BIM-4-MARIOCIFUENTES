@@ -1,0 +1,18 @@
+.home {
+  max-width: 800px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+  text-align: center;
+}
+
+.home h1 {
+  color: #2c3e50;
+  font-size: 1.9rem;
+  margin-bottom: 0.8rem;
+}
+
+.home p {
+  color: #555;
+  font-size: 1.05rem;
+  line-height: 1.5;
+}

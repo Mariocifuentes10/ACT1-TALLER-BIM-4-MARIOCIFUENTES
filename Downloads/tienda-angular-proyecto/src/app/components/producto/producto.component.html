@@ -1,0 +1,27 @@
+<div class="product-list">
+  <h2>🛍️ Listado de Productos</h2>
+  <div class="cards-container">
+    <div class="card" *ngFor="let product of products; let i = index" [style.animation-delay]="i * 0.15 + 's'">
+
+      <span class="stock-badge" [class.low]="product.stock < 10">
+        {{ product.stock < 10 ? '🔥 Últimas ' + product.stock : '✅ ' + product.stock + ' disp.' }}
+      </span>
+
+      <div class="card-icon">{{ product.icon }}</div>
+
+      <span class="category">{{ product.category }}</span>
+      <h3 class="name">{{ product.name }}</h3>
+
+      <div class="stars">
+        <span *ngFor="let s of [1,2,3,4,5]">{{ s <= product.rating ? '⭐' : '☆' }}</span>
+      </div>
+
+      <p class="description">{{ product.description }}</p>
+
+      <div class="card-footer">
+        <div class="price-tag">💰 Q{{ product.price.toFixed(2) }}</div>
+        <button class="buy-btn">🛒 Agregar</button>
+      </div>
+    </div>
+  </div>
+</div>
